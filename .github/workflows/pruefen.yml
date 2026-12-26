@@ -1,0 +1,64 @@
+# Prüft bei jedem Push und jedem Pull Request, ob die Dateien im Repo in sich stimmen.
+# MOTIS selbst läuft hier nicht: Programm, Karte und Fahrplan liegen nicht in Git (siehe README).
+name: Prüfen
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pruefen-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  syntax:
+    name: Syntax
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Shell-Skripte
+        run: |
+          git ls-files -z '*.sh' | xargs -0 -r -n1 bash -n
+          git ls-files -z '*.sh' | xargs -0 -r shellcheck
+
+      - name: Python
+        run: git ls-files -z '*.py' | xargs -0 -r python3 -m py_compile
+
+      - name: JSON
+        run: git ls-files -z '*.json' | xargs -0 -r -n1 python3 -m json.tool > /dev/null
+
+      - name: YAML
+        run: |
+          git ls-files -z '*.yml' '*.yaml' | xargs -0 -r python3 -c '
+          import sys, yaml
+          for pfad in sys.argv[1:]:
+              with open(pfad, encoding="utf-8") as datei:
+                  yaml.safe_load(datei)
+              print("ok", pfad)
+          '
+
+  feed:
+    name: Scooter-Feed passt zu erzeuge.py
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Feed neu erzeugen
+        working-directory: routing/scooter
+        run: python3 erzeuge.py
+
+      # last_updated ist die Uhrzeit des Laufs und ändert sich immer, alles andere muss gleich bleiben.
+      - name: Mit dem eingecheckten Feed vergleichen
+        working-directory: routing/scooter
+        run: |
+          if ! git diff --exit-code -I '"last_updated"' -- feed; then
+            echo "::error::feed/ passt nicht zu erzeuge.py. Bitte 'python3 erzeuge.py' in routing/scooter ausführen und das Ergebnis mit committen."
+            exit 1
+          fi

@@ -1,0 +1,20 @@
+# MOTIS-Konfiguration: Bus und Bahn in Hamburg
+server:
+  host: 127.0.0.1          # nur auf diesem Mac erreichbar
+  port: 8080
+  web_folder: motis/v2.9.2/ui
+osm: daten/osm/hamburg.osm.pbf
+timetable:
+  first_day: TODAY
+  num_days: 60             # hält Speicherbedarf klein, danach neu importieren
+  with_shapes: true
+  datasets:
+    hvv:
+      path: daten/gtfs/hvv.gtfs.zip
+tiles:
+  profile: motis/v2.9.2/tiles-profiles/full.lua
+  db_size: 8589934592      # 8 GB Obergrenze
+street_routing: true
+osr_footpath: false
+geocoding: true
+reverse_geocoding: true

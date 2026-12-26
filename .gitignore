@@ -1,0 +1,11 @@
+# Geheime Schlüssel
+.env
+.env.*
+!.env.example
+# Große Dateien, siehe README
+routing/motis/
+routing/daten/
+routing/data/
+*.log
+node_modules/
+.DS_Store

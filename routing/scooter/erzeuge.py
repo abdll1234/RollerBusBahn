@@ -4,14 +4,11 @@ import time
 
 ADRESSE = "http://localhost:8081"
 
-# Um diese Orte herum werden Scooter verteilt
-ORTE = [
-    ("Stellingen", 53.5995, 9.9334),
-    ("Jungfernstieg", 53.5525, 9.9930),
-    ("Altona", 53.5521, 9.9352),
-    ("Dammtor", 53.5607, 9.9896),
-    ("Billstedt", 53.5407, 10.1070),
-]
+ANZAHL = 5000
+
+# Rechteck um Hamburg
+SUED, NORD = 53.45, 53.65
+WEST, OST = 9.80, 10.20
 
 
 def speichern(name, daten):
@@ -27,18 +24,21 @@ def speichern(name, daten):
 
 
 random.seed(1)  # immer dieselben Positionen, gut zum Testen
+
+# zufällige Generierung von 5000 Rollern in Hamburg
+# Unrealistische Standorte können vorkommen, da nur ein Rechteck und keine genauen Geodaten von Hamburg gegeben sind. 
 scooter = []
-for ort, lat, lon in ORTE:
-    for nummer in range(20):
-        scooter.append({
-            "bike_id": f"{ort}-{nummer}",
-            "lat": round(lat + random.uniform(-0.005, 0.005), 6),
-            "lon": round(lon + random.uniform(-0.008, 0.008), 6),
-            "is_reserved": False,
-            "is_disabled": False,
-            "vehicle_type_id": "scooter",
-            "current_range_meters": random.randint(5000, 30000),
-        })
+for nummer in range(ANZAHL):
+    scooter.append({
+        "bike_id": f"scooter-{nummer}",
+        "lat": round(random.uniform(SUED, NORD), 6),
+        "lon": round(random.uniform(WEST, OST), 6),
+        "is_reserved": False,
+        "is_disabled": False,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": random.randint(5000, 30000),
+    })
+
 
 speichern("system_information", {
     "system_id": "test-scooter",

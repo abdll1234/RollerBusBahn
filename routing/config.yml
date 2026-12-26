@@ -18,3 +18,7 @@ street_routing: true
 osr_footpath: false
 geocoding: true
 reverse_geocoding: true
+gbfs:                      # hält die Scooter für den dynamsichen Wechsel
+  feeds:
+    test-scooter:
+      url: http://localhost:8081/gbfs.json

@@ -1,0 +1,23 @@
+{
+  "last_updated": 1798320559,
+  "ttl": 60,
+  "version": "2.3",
+  "data": {
+    "de": {
+      "feeds": [
+        {
+          "name": "system_information",
+          "url": "http://localhost:8081/system_information.json"
+        },
+        {
+          "name": "vehicle_types",
+          "url": "http://localhost:8081/vehicle_types.json"
+        },
+        {
+          "name": "free_bike_status",
+          "url": "http://localhost:8081/free_bike_status.json"
+        }
+      ]
+    }
+  }
+}

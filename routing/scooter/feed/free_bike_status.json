@@ -1,0 +1,909 @@
+{
+  "last_updated": 1798320559,
+  "ttl": 60,
+  "version": "2.3",
+  "data": {
+    "bikes": [
+      {
+        "bike_id": "Stellingen-0",
+        "lat": 53.595844,
+        "lon": 9.938959,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 7067
+      },
+      {
+        "bike_id": "Stellingen-1",
+        "lat": 53.597051,
+        "lon": 9.933327,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 19728
+      },
+      {
+        "bike_id": "Stellingen-2",
+        "lat": 53.599222,
+        "lon": 9.931474,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 11879
+      },
+      {
+        "bike_id": "Stellingen-3",
+        "lat": 53.595439,
+        "lon": 9.925854,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 17773
+      },
+      {
+        "bike_id": "Stellingen-4",
+        "lat": 53.598828,
+        "lon": 9.937596,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 5069
+      },
+      {
+        "bike_id": "Stellingen-5",
+        "lat": 53.601458,
+        "lon": 9.929661,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 12496
+      },
+      {
+        "bike_id": "Stellingen-6",
+        "lat": 53.600412,
+        "lon": 9.927036,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 15401
+      },
+      {
+        "bike_id": "Stellingen-7",
+        "lat": 53.594806,
+        "lon": 9.925807,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 22741
+      },
+      {
+        "bike_id": "Stellingen-8",
+        "lat": 53.594592,
+        "lon": 9.9395,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 27494
+      },
+      {
+        "bike_id": "Stellingen-9",
+        "lat": 53.596666,
+        "lon": 9.932154,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 5951
+      },
+      {
+        "bike_id": "Stellingen-10",
+        "lat": 53.599776,
+        "lon": 9.937619,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 21246
+      },
+      {
+        "bike_id": "Stellingen-11",
+        "lat": 53.600029,
+        "lon": 9.930931,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 27178
+      },
+      {
+        "bike_id": "Stellingen-12",
+        "lat": 53.596688,
+        "lon": 9.932754,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 14495
+      },
+      {
+        "bike_id": "Stellingen-13",
+        "lat": 53.603765,
+        "lon": 9.932059,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 23233
+      },
+      {
+        "bike_id": "Stellingen-14",
+        "lat": 53.603722,
+        "lon": 9.927,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 25622
+      },
+      {
+        "bike_id": "Stellingen-15",
+        "lat": 53.604425,
+        "lon": 9.939159,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 8961
+      },
+      {
+        "bike_id": "Stellingen-16",
+        "lat": 53.601931,
+        "lon": 9.939729,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 28304
+      },
+      {
+        "bike_id": "Stellingen-17",
+        "lat": 53.599508,
+        "lon": 9.940875,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 21636
+      },
+      {
+        "bike_id": "Stellingen-18",
+        "lat": 53.6028,
+        "lon": 9.936125,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 14940
+      },
+      {
+        "bike_id": "Stellingen-19",
+        "lat": 53.597342,
+        "lon": 9.940975,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 21363
+      },
+      {
+        "bike_id": "Jungfernstieg-0",
+        "lat": 53.555962,
+        "lon": 9.993085,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 24300
+      },
+      {
+        "bike_id": "Jungfernstieg-1",
+        "lat": 53.556033,
+        "lon": 9.992684,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 29370
+      },
+      {
+        "bike_id": "Jungfernstieg-2",
+        "lat": 53.555474,
+        "lon": 9.991629,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 10669
+      },
+      {
+        "bike_id": "Jungfernstieg-3",
+        "lat": 53.551171,
+        "lon": 9.999124,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 27101
+      },
+      {
+        "bike_id": "Jungfernstieg-4",
+        "lat": 53.554882,
+        "lon": 9.986383,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 26750
+      },
+      {
+        "bike_id": "Jungfernstieg-5",
+        "lat": 53.552584,
+        "lon": 9.997455,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 22070
+      },
+      {
+        "bike_id": "Jungfernstieg-6",
+        "lat": 53.5559,
+        "lon": 9.990928,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 29011
+      },
+      {
+        "bike_id": "Jungfernstieg-7",
+        "lat": 53.547796,
+        "lon": 9.985696,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 28048
+      },
+      {
+        "bike_id": "Jungfernstieg-8",
+        "lat": 53.555983,
+        "lon": 9.994837,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 23945
+      },
+      {
+        "bike_id": "Jungfernstieg-9",
+        "lat": 53.551436,
+        "lon": 9.987726,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 21457
+      },
+      {
+        "bike_id": "Jungfernstieg-10",
+        "lat": 53.549769,
+        "lon": 9.985197,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 11537
+      },
+      {
+        "bike_id": "Jungfernstieg-11",
+        "lat": 53.552896,
+        "lon": 9.998765,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 12607
+      },
+      {
+        "bike_id": "Jungfernstieg-12",
+        "lat": 53.551545,
+        "lon": 9.990501,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 23933
+      },
+      {
+        "bike_id": "Jungfernstieg-13",
+        "lat": 53.551033,
+        "lon": 9.999556,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 26601
+      },
+      {
+        "bike_id": "Jungfernstieg-14",
+        "lat": 53.55298,
+        "lon": 10.000314,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 5187
+      },
+      {
+        "bike_id": "Jungfernstieg-15",
+        "lat": 53.551337,
+        "lon": 9.998711,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 29264
+      },
+      {
+        "bike_id": "Jungfernstieg-16",
+        "lat": 53.552625,
+        "lon": 9.987068,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 23394
+      },
+      {
+        "bike_id": "Jungfernstieg-17",
+        "lat": 53.549555,
+        "lon": 10.000196,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 20764
+      },
+      {
+        "bike_id": "Jungfernstieg-18",
+        "lat": 53.5562,
+        "lon": 9.99412,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 11548
+      },
+      {
+        "bike_id": "Jungfernstieg-19",
+        "lat": 53.55691,
+        "lon": 9.991614,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 16691
+      },
+      {
+        "bike_id": "Altona-0",
+        "lat": 53.551244,
+        "lon": 9.927225,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 22698
+      },
+      {
+        "bike_id": "Altona-1",
+        "lat": 53.553335,
+        "lon": 9.936999,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 20012
+      },
+      {
+        "bike_id": "Altona-2",
+        "lat": 53.553099,
+        "lon": 9.940073,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 25819
+      },
+      {
+        "bike_id": "Altona-3",
+        "lat": 53.548872,
+        "lon": 9.936551,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 8001
+      },
+      {
+        "bike_id": "Altona-4",
+        "lat": 53.555084,
+        "lon": 9.939954,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 13365
+      },
+      {
+        "bike_id": "Altona-5",
+        "lat": 53.547425,
+        "lon": 9.942297,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 7308
+      },
+      {
+        "bike_id": "Altona-6",
+        "lat": 53.547932,
+        "lon": 9.927467,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 5477
+      },
+      {
+        "bike_id": "Altona-7",
+        "lat": 53.554641,
+        "lon": 9.931699,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 13802
+      },
+      {
+        "bike_id": "Altona-8",
+        "lat": 53.548195,
+        "lon": 9.937197,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 16286
+      },
+      {
+        "bike_id": "Altona-9",
+        "lat": 53.550003,
+        "lon": 9.92988,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 13362
+      },
+      {
+        "bike_id": "Altona-10",
+        "lat": 53.552374,
+        "lon": 9.92989,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 13942
+      },
+      {
+        "bike_id": "Altona-11",
+        "lat": 53.553582,
+        "lon": 9.931912,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 28023
+      },
+      {
+        "bike_id": "Altona-12",
+        "lat": 53.55032,
+        "lon": 9.93478,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 5774
+      },
+      {
+        "bike_id": "Altona-13",
+        "lat": 53.55022,
+        "lon": 9.932693,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 11161
+      },
+      {
+        "bike_id": "Altona-14",
+        "lat": 53.549684,
+        "lon": 9.931255,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 28925
+      },
+      {
+        "bike_id": "Altona-15",
+        "lat": 53.552201,
+        "lon": 9.930545,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 24845
+      },
+      {
+        "bike_id": "Altona-16",
+        "lat": 53.551417,
+        "lon": 9.942809,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 12385
+      },
+      {
+        "bike_id": "Altona-17",
+        "lat": 53.547279,
+        "lon": 9.929543,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 28554
+      },
+      {
+        "bike_id": "Altona-18",
+        "lat": 53.556699,
+        "lon": 9.934331,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 21590
+      },
+      {
+        "bike_id": "Altona-19",
+        "lat": 53.553882,
+        "lon": 9.935915,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 12228
+      },
+      {
+        "bike_id": "Dammtor-0",
+        "lat": 53.56547,
+        "lon": 9.991692,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 27775
+      },
+      {
+        "bike_id": "Dammtor-1",
+        "lat": 53.560866,
+        "lon": 9.985171,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 26250
+      },
+      {
+        "bike_id": "Dammtor-2",
+        "lat": 53.556007,
+        "lon": 9.992398,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 15526
+      },
+      {
+        "bike_id": "Dammtor-3",
+        "lat": 53.562298,
+        "lon": 9.988421,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 29164
+      },
+      {
+        "bike_id": "Dammtor-4",
+        "lat": 53.558686,
+        "lon": 9.997086,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 6554
+      },
+      {
+        "bike_id": "Dammtor-5",
+        "lat": 53.558764,
+        "lon": 9.995336,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 15169
+      },
+      {
+        "bike_id": "Dammtor-6",
+        "lat": 53.564872,
+        "lon": 9.986366,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 10184
+      },
+      {
+        "bike_id": "Dammtor-7",
+        "lat": 53.559862,
+        "lon": 9.985638,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 5277
+      },
+      {
+        "bike_id": "Dammtor-8",
+        "lat": 53.561307,
+        "lon": 9.995208,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 24352
+      },
+      {
+        "bike_id": "Dammtor-9",
+        "lat": 53.563894,
+        "lon": 9.996995,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 23686
+      },
+      {
+        "bike_id": "Dammtor-10",
+        "lat": 53.560309,
+        "lon": 9.994847,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 28069
+      },
+      {
+        "bike_id": "Dammtor-11",
+        "lat": 53.56193,
+        "lon": 9.982199,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 11566
+      },
+      {
+        "bike_id": "Dammtor-12",
+        "lat": 53.559169,
+        "lon": 9.984892,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 27090
+      },
+      {
+        "bike_id": "Dammtor-13",
+        "lat": 53.564666,
+        "lon": 9.991063,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 21133
+      },
+      {
+        "bike_id": "Dammtor-14",
+        "lat": 53.556744,
+        "lon": 9.992255,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 14701
+      },
+      {
+        "bike_id": "Dammtor-15",
+        "lat": 53.560741,
+        "lon": 9.981875,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 25058
+      },
+      {
+        "bike_id": "Dammtor-16",
+        "lat": 53.564416,
+        "lon": 9.995995,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 5592
+      },
+      {
+        "bike_id": "Dammtor-17",
+        "lat": 53.55727,
+        "lon": 9.995321,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 23459
+      },
+      {
+        "bike_id": "Dammtor-18",
+        "lat": 53.563527,
+        "lon": 9.987026,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 11980
+      },
+      {
+        "bike_id": "Dammtor-19",
+        "lat": 53.558365,
+        "lon": 9.983142,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 17426
+      },
+      {
+        "bike_id": "Billstedt-0",
+        "lat": 53.545022,
+        "lon": 10.104502,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 27515
+      },
+      {
+        "bike_id": "Billstedt-1",
+        "lat": 53.541043,
+        "lon": 10.111287,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 22449
+      },
+      {
+        "bike_id": "Billstedt-2",
+        "lat": 53.538046,
+        "lon": 10.110607,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 7774
+      },
+      {
+        "bike_id": "Billstedt-3",
+        "lat": 53.53703,
+        "lon": 10.101665,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 22636
+      },
+      {
+        "bike_id": "Billstedt-4",
+        "lat": 53.53783,
+        "lon": 10.111146,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 24667
+      },
+      {
+        "bike_id": "Billstedt-5",
+        "lat": 53.540759,
+        "lon": 10.103085,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 16103
+      },
+      {
+        "bike_id": "Billstedt-6",
+        "lat": 53.539103,
+        "lon": 10.103659,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 24791
+      },
+      {
+        "bike_id": "Billstedt-7",
+        "lat": 53.543495,
+        "lon": 10.110442,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 21016
+      },
+      {
+        "bike_id": "Billstedt-8",
+        "lat": 53.537053,
+        "lon": 10.107819,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 8416
+      },
+      {
+        "bike_id": "Billstedt-9",
+        "lat": 53.538907,
+        "lon": 10.105506,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 17459
+      },
+      {
+        "bike_id": "Billstedt-10",
+        "lat": 53.544362,
+        "lon": 10.11161,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 9096
+      },
+      {
+        "bike_id": "Billstedt-11",
+        "lat": 53.539109,
+        "lon": 10.108843,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 17387
+      },
+      {
+        "bike_id": "Billstedt-12",
+        "lat": 53.536467,
+        "lon": 10.107804,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 23545
+      },
+      {
+        "bike_id": "Billstedt-13",
+        "lat": 53.536517,
+        "lon": 10.103268,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 14684
+      },
+      {
+        "bike_id": "Billstedt-14",
+        "lat": 53.541344,
+        "lon": 10.113801,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 20000
+      },
+      {
+        "bike_id": "Billstedt-15",
+        "lat": 53.544668,
+        "lon": 10.100724,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 6499
+      },
+      {
+        "bike_id": "Billstedt-16",
+        "lat": 53.543978,
+        "lon": 10.099198,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 26968
+      },
+      {
+        "bike_id": "Billstedt-17",
+        "lat": 53.535845,
+        "lon": 10.105617,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 6311
+      },
+      {
+        "bike_id": "Billstedt-18",
+        "lat": 53.537579,
+        "lon": 10.111568,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 24228
+      },
+      {
+        "bike_id": "Billstedt-19",
+        "lat": 53.53991,
+        "lon": 10.100849,
+        "is_reserved": false,
+        "is_disabled": false,
+        "vehicle_type_id": "scooter",
+        "current_range_meters": 10484
+      }
+    ]
+  }
+}

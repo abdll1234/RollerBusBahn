@@ -1,0 +1,11 @@
+{
+  "last_updated": 1798320559,
+  "ttl": 60,
+  "version": "2.3",
+  "data": {
+    "system_id": "test-scooter",
+    "language": "de",
+    "name": "Test-Scooter (simuliert)",
+    "timezone": "Europe/Berlin"
+  }
+}

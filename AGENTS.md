@@ -69,4 +69,4 @@ git diff --exit-code -I '"last_updated"' -- feed
 
 ## Sprache
 
-Deutsch: README, Kommentare, Namen im Code (`speichern`, `ORTE`) und Commit-Nachrichten.
+Deutsch: README, Kommentare, Namen im Code (`speichern`, `ADRESSE`) und Commit-Nachrichten.
